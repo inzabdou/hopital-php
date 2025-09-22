@@ -1,0 +1,129 @@
+/***************************************************
+** Fichier : style.css                            **
+****************************************************
+** Date de début développement : 29/11/2023       **
+****************************************************
+** Historique :                                   **
+** 05/12/2023 -> Apparence générale + ergonomique **
+****************************************************/
+
+/* Ensemble : Centrage des blocs*/
+body {
+    background-color: #f0f5f5;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Bloc gauche : recherche */
+.container {
+    background-color: #ffffff;
+    width: 300px;
+    height: 82%;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Bloc droit : résultats */
+.result-container {
+    background-color: #add8e6; /* Changed to light blue */
+    width: 300px;
+    height: 83%;
+    padding: 15px;
+    border-radius: 10px;
+    margin-left: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Conteneur formulaire pour la méthode "post" */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Titre des filtres */
+label {
+    color: #0066cc;
+    margin-bottom: 8px;
+    margin-top: 4px;
+    text-align: left;
+}
+
+/* Filtres de recherche */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #3498db;
+    border-radius: 4px;
+    box-sizing: border-box;
+    color: #333;
+    font-family: 'Roboto', sans-serif;
+    size: 1;
+}
+
+/* Bouton rechercher */
+button {
+    background-color: #0066cc;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Lorsque l'on passe la souris sur le boutton*/
+button:hover {
+    background-color: #004080;
+}
+
+/* Titre du bloc de résultats "Résultats de la recherche" */
+.result-title {
+    color: blue;
+    font-size: 16px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* Lignes du résultat */
+.result-item {
+    width: 100%;
+    max-width: 100%;
+    padding: 8px;
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+}
+
+/* Bloc du titre de la recherche */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+/* Icône de l'hôpital */
+.icon {
+    width: 100px;
+    height: auto;
+}
+
+/* Titre de la recherche "Hôpital : Base de données"  */
+.title {
+    font-size: 18px;
+    color: black;
+    font-weight: bold;
+}

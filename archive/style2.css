@@ -1,0 +1,101 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F6F8FE;
+    margin: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #456CE3;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    font-family: 'Quicksand', sans-serif;
+    border-bottom: solid #F6F8FE 2px;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #F6F8FE;
+    text-align: center;
+    font-family: 'Quicksand', sans-serif;
+}
+
+p {
+    margin-bottom: 10px;
+    color: black;
+}
+
+.navigation-buttons {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+button {
+    background-color: #0066cc;
+    color: #F6F8FE;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 0 10px;
+}
+
+.back-to-menu {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background-color: #FF7366;
+}
+
+.back-to-menu:hover {
+    background-color: #ff4837;
+}
+
+.patient-card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+}
+
+.patient-card h1 {
+    color: #333;
+}
+
+.patient-card p {
+    margin: 10px 0;
+}
+
+.navigation-buttons {
+    margin-top: 20px;
+}
+
+.navigation-buttons button {
+    background-color: #F6F8FE;
+    color: black;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.navigation-buttons button:hover {
+    background-color: #d5d2d2;
+}
+
+.separator-line {
+    width: 100%;
+    border-top: 2px solid #456CE3;
+    margin: 10px 0; 
+}

@@ -1,0 +1,183 @@
+
+/***************************************************
+** Fichier : style2.css                           **
+****************************************************
+** Date de début développement : 29/11/2023       **
+****************************************************
+** Historique :                                   **
+** 30/11/2023 ->                                      **
+****************************************************/
+
+/* Général, arrière-plan */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F6F8FE;
+    margin: 20px;
+}
+
+/* Cadre de la fiche patient */
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #456CE3;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Titre de la fiche patient */
+h1 {
+    color: white;
+    text-align: center;
+    font-family: 'Quicksand', sans-serif;
+    border-bottom: solid #F6F8FE 2px;
+    padding-bottom: 10px;
+}
+
+/* Ligne identifiant patient */
+h3 {
+    color: #F6F8FE;
+    text-align: center;
+    font-family: 'Quicksand', sans-serif;
+}
+
+/* Style des informations du patient */
+p {
+    margin-bottom: 10px;
+    color: black;
+}
+
+/* Boutons de navigation : centrage*/
+.navigation-buttons {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Style des boutons */
+button {
+    background-color: #0066cc;
+    color: #F6F8FE;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 0 10px;
+}
+
+/* Bouton Menu */
+.back-to-menu {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background-color: #FF7366;
+}
+
+/* Survoler le bouton Menu */
+.back-to-menu:hover {
+    background-color: #ff4837;
+}
+
+/* Carte du patient */
+.patient-card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+}
+
+/* Espacement dans les informations patient */
+.patient-card p {
+    margin: 10px 0;
+}
+
+/* Style des boutons de navigation */
+.navigation-buttons button {
+    background-color: #F6F8FE;
+    color: black;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 10px;
+    display: flex;
+}
+
+/* Survoler les boutons de navigation */
+.navigation-buttons button:hover {
+    background-color: #d5d2d2;
+}
+
+/* Ligne de séparation dans la carte patient */
+.separator-line {
+    width: 100%;
+    border-top: 2px solid #456CE3;
+    margin: 10px 0; 
+}
+
+.media {
+    border: 1px solid #ccc;
+    display: inline-block;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+.prescription {
+    border: 1px solid #ccc;
+    padding: 6px 12px;
+    cursor: pointer;
+    float: center;
+    display: flex;
+}
+
+.divprescription .prescription {
+    border: 1px solid #ccc;
+    padding: 6px 12px;
+    cursor: pointer;
+    float: right;
+    display: flex;
+}
+
+#chargement_media,
+#chargement_prescription {
+    display:none;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header .img,
+.header .infos {
+    margin: 0 10px;
+}
+
+.header .infos {
+    flex: 2; 
+}
+
+.header .img {
+    flex: 1; 
+    text-align: center;
+}
+
+img {
+    border: 1 solid black;
+    width: 200px;
+    max-width: 100%;
+    height: 200px;
+    max-height: 100%;
+}
+
+.form {
+    float: right;
+}
+
+label
+{
+    color: #F6F8FE;
+}

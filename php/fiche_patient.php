@@ -116,6 +116,15 @@
             ?>
         </div>
 
+        <!-- Bouton transférer patient -->
+        <div class="transfer-button">
+            <form action="transferer_patient.php" method="get">
+                <!-- On transmet l'id du patient pour pré-remplissage -->
+                <input type="hidden" name="id" value="<?= $patient_id ?>">
+                <button type="submit">Transférer le patient</button>
+            </form>
+        </div>
+
         <!-- Boutons de navigation -->
         <div class="navigation-buttons">
             <!-- Bouton Précédent -->
